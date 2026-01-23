@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="author" content="Haiyang Li">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <title>Bear Ninja Hunter</title>
+
+    
+</head>
+
+<body>
+    <div>
+        <span id="pname"></span>
+        <br>
+        <span id="computer"></span>
+    </div>
+
+</body>
+
+<script>
+        let pname = prompt("To continue, please enter your name: ");
+        alert(`Hi  ${pname}  let's play!`);
+        let prole = prompt("Who are you? Bear , Ninjia or Hunter");
+
+        document.getElementById("pname").innerText = `${pname} , you picked the ${prole}`;
+
+        document.getElementById("computer").innerText = `The computer picked up Bear`;
+        console.log(`${pname} , you picked the ${prole}`);
+        console.log(`The computer picked up Bear`)
+</script>
